@@ -1,0 +1,5 @@
+Semantic error @ 13:7: redefinition of function 'foo' with identical signature
+Semantic error @ 4:1: cannot assign to constant 'c'
+Semantic error @ 7:5: redeclaration of 'x' in the same scope
+Semantic error @ 10:13: len() expects a string argument, got 'int[]'
+Semantic error @ 15:13: operator '+' invalid for types 'int' and 'string'

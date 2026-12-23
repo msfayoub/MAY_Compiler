@@ -1,0 +1,11 @@
+program nested_closure;
+
+// Expected: the compiler rejects this program.
+int outer(int x) {
+    int addX(int n) {
+        return n + x;
+    }
+    return addX(1);
+}
+print(outer(41));
+print("\n");

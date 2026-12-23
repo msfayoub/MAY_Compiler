@@ -1,0 +1,2 @@
+Lexical error @ 3:11: unexpected character '@'
+Semantic error @ 4:7: undeclared identifier 'x'

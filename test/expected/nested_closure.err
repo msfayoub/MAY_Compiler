@@ -1,0 +1,1 @@
+Semantic error @ 6:20: nested function 'addX' cannot capture local variable 'x' from enclosing scope

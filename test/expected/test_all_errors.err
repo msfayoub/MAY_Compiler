@@ -1,0 +1,7 @@
+Lexical error @ 17:17: unexpected character '@'
+Syntax error @ 18:15: syntax error, unexpected SEMI
+Semantic error @ 11:5: non-void function 'missing_ret' may reach end without returning a value of type 'int'
+Semantic error @ 19:16: expected int add(int, int) got int add(float, int)
+Semantic error @ 22:15: array index 5 out of bounds for array of length 3
+Semantic error @ 28:10: duplicate case value '1' in switch
+Semantic error @ 30:10: case label must be a constant expression
